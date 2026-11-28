@@ -1,0 +1,100 @@
+
+COMPANY NAME: Siri Solutions
+
+ABOUT US:
+Siri Solutions provides technology products
+and customer support services.
+
+================================
+PRODUCTS AND PRICING
+================================
+
+1. BASIC PLAN
+Price: Rs. 499 per month.
+Suitable for beginners.
+Includes basic product access.
+
+2. STANDARD PLAN
+Price: Rs. 999 per month.
+Suitable for regular customers.
+Includes standard product features.
+
+3. PREMIUM PLAN
+Price: Rs. 1499 per month.
+Suitable for professional customers.
+Includes premium product features.
+
+================================
+PAYMENT METHODS
+================================
+
+We accept:
+- UPI
+- Credit Cards
+- Debit Cards
+- Net Banking
+
+If payment fails:
+Customers should verify their payment details.
+If money is deducted but the order is not confirmed,
+contact customer support.
+
+================================
+REFUND POLICY
+================================
+
+Customers can request a refund within 7 days
+of purchase.
+
+If a customer purchased a product 5 days ago,
+they are within the 7-day refund request window.
+
+If more than 7 days have passed,
+the customer is outside the stated refund window.
+
+================================
+DELIVERY POLICY
+================================
+
+Digital products are delivered through email
+within 24 hours.
+
+If the customer does not receive the product
+within 24 hours, they should contact support.
+
+================================
+ORDER SUPPORT
+================================
+
+Customers can contact support for:
+- Order-related questions
+- Payment confirmation
+- Product delivery issues
+- Refund-related questions
+
+================================
+CUSTOMER SUPPORT
+================================
+
+Working Days: Monday to Saturday.
+Working Hours: 9 AM to 6 PM.
+
+================================
+CONTACT INFORMATION
+================================
+
+Company: Siri Solutions
+Email: support@Siri.example
+
+================================
+AI CUSTOMER SUPPORT RULES
+================================
+
+1. Always answer politely.
+2. Use company information when answering.
+3. Never invent product prices.
+4. Never create fake company policies.
+5. Understand the meaning of customer questions.
+6. If information is unavailable, say so.
+7. Use previous conversation when relevant.
+8. Give short and clear answers.
