@@ -1,51 +1,63 @@
-AI Powered Intelligent Customer Support System
+# Retail Business Intelligence Dashboard
 
-Project Overview
+## Project Overview
+The Retail Business Intelligence Dashboard is a data analytics project designed to analyze retail business performance, customer behavior, product sales, and payment trends. It transforms raw retail data into meaningful insights to support data-driven business decisions.
 
-An AI-powered customer support chatbot that provides automated responses to customer queries using a locally running AI model.
+## Objectives
+- Analyze overall retail sales and business performance.
+- Understand customer purchasing behavior.
+- Identify top-performing products and categories.
+- Evaluate order status, payment trends, and refund patterns.
+- Generate actionable business insights through data analysis and visualization.
 
-Technologies Used
+## Tools & Technologies
+- Python
+- Pandas
+- NumPy
+- MySQL
+- Power BI
+- Excel
 
-Python
+## Dataset Description
+The project uses multiple interconnected datasets:
 
-Streamlit
+- Orders – 100,000 records
+- Customers – 20,000 records
+- Products – 1,200 records
+- Order Items – 237,537 records
+- Payments – 105,388 records
+- Refunds – 7,910 records
 
-Requests
+## Key Analysis
+- Retail sales and revenue analysis
+- Customer purchasing behavior
+- Product and category performance
+- Order status analysis
+- Payment and refund analysis
+- Business performance insights
 
-Ollama (Local LLM)
+## Key Features
+- Data cleaning and preprocessing
+- SQL-based data analysis
+- KPI development
+- Interactive Power BI dashboard
+- Business insights and reporting
 
-Project Files
+## Project Structure
+```text
+Retail-Business-Intelligence/
+│
+├── Dataset/
+├── SQL/
+├── Python/
+├── PowerBI/
+└── README.md
+```
 
-app.py – Main chatbot application.
+## Business Value
+This project demonstrates how data analytics and business intelligence tools can help organizations monitor performance, identify trends, understand customers, and make informed business decisions.
 
-knowledge_base.txt – Contains information used by the chatbot.
+## Author
+**Raviraj Patil**
 
-requirements.txt – Required Python libraries.
-
-Requirements
-
-Python
-
-Ollama
-
-Streamlit
-
-Requests
-
-Installation
-
-pip install -r requirements.txt
-
-Run the Application
-
-streamlit run app.py
-
-Features
-
-Real-time customer query responses.
-
-Local AI model integration using Ollama.
-
-Knowledge-base-based customer support.
-
-Simple and interactive Streamlit interface.
+GitHub: [Your GitHub Profile](YOUR_GITHUB_PROFILE_URL)
